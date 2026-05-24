@@ -11,6 +11,17 @@ export async function generateMetadata({ params }: Props) {
   return { title: `${slug.replace(/-/g, " ").toUpperCase()} — FRAME7 Audiovisual` };
 }
 
+export async function generateStaticParams() {
+  return [
+    { slug: "campanha-institucional" },
+    { slug: "documentario-aereo" },
+    { slug: "reel-de-produto" },
+    { slug: "manifesto-de-marca" },
+    { slug: "cobertura-de-evento" },
+    { slug: "video-social-media" },
+  ];
+}
+
 export default async function ProjectPage({ params }: Props) {
   const { slug } = await params;
 
