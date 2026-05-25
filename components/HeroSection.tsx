@@ -30,7 +30,7 @@ export default function HeroSection() {
           preload="auto"
           className="absolute inset-0 w-full h-full object-cover"
         >
-          <source src="/videos/hero-bg.mp4" type="video/mp4" />
+          <source src=`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/hero-bg.mp4` type="video/mp4" />
         </video>
         {/* Fallback surface when video hasn't loaded yet */}
         <div className="absolute inset-0 bg-surface" style={{ zIndex: -1 }} />

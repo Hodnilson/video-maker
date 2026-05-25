@@ -12,21 +12,21 @@ const reels = [
     title: "Campanha Institucional",
     client: "TechCorp Brasil",
     category: "INSTITUCIONAL",
-    videoSrc: "/videos/campanha-institucional.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/campanha-institucional.mp4`,
   },
   {
     id: "documentario-aereo",
     title: "Documentário Aéreo",
     client: "Serra Gaúcha Turismo",
     category: "DOCUMENTÁRIO",
-    videoSrc: "/videos/documentario-aereo.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/documentario-aereo.mp4`,
   },
   {
     id: "manifesto-marca",
     title: "Manifesto de Marca",
     client: "Grupo Horizonte",
     category: "BRANDING",
-    videoSrc: "/videos/manifesto-marca.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/manifesto-marca.mp4`,
   },
 ];
 

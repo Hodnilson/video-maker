@@ -21,7 +21,7 @@ const features: {
     description:
       "Câmeras Full Frame, lentes anamórficas e iluminação profissional. Cada frame construído para comunicar autoridade e beleza visual.",
     Icon: Aperture,
-    videoSrc: "/videos/VÍDEO-MOTOCROSS-ARENA-BEIRA-RIO.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/VÍDEO-MOTOCROSS-ARENA-BEIRA-RIO.mp4`,
   },
   {
     number: "02",

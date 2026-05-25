@@ -7,37 +7,37 @@ const projects = [
     title: "Campanha Institucional",
     client: "TechCorp Brasil",
     category: "INSTITUCIONAL",
-    videoSrc: "/videos/campanha-institucional.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/campanha-institucional.mp4`,
   },
   {
     title: "Documentário Aéreo",
     client: "Serra Gaúcha Turismo",
     category: "DOCUMENTÁRIO",
-    videoSrc: "/videos/documentario-aereo.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/documentario-aereo.mp4`,
   },
   {
     title: "Reel de Produto",
     client: "Luxe Brand",
     category: "PRODUTO",
-    videoSrc: "/videos/reel-produto.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/reel-produto.mp4`,
   },
   {
     title: "Manifesto de Marca",
     client: "Grupo Horizonte",
     category: "BRANDING",
-    videoSrc: "/videos/manifesto-marca.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/manifesto-marca.mp4`,
   },
   {
     title: "Cobertura de Evento",
     client: "Summit Connect 2024",
     category: "EVENTO",
-    videoSrc: "/videos/cobertura-evento.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/cobertura-evento.mp4`,
   },
   {
     title: "Vídeo Social Media",
     client: "Studio Forma",
     category: "SOCIAL",
-    videoSrc: "/videos/social-media.mp4",
+    videoSrc: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/social-media.mp4`,
   },
 ];
 

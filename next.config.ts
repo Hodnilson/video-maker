@@ -1,10 +1,14 @@
 import type { NextConfig } from "next";
 
+const isProd = process.env.NODE_ENV === 'production';
+
 const nextConfig: NextConfig = {
   output: "export",
   images: {
     unoptimized: true,
   },
+  basePath: isProd ? '/Video-Maker' : '',
+  assetPrefix: isProd ? '/Video-Maker/' : '',
 };
 
 export default nextConfig;

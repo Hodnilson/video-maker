@@ -9,7 +9,7 @@ interface ProjectCardProps {
   title: string;
   client: string;
   category: string;
-  videoSrc?: string; // e.g. "/videos/project.mp4"
+  videoSrc?: string; // e.g. `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/videos/project.mp4`
 }
 
 export default function ProjectCard({
